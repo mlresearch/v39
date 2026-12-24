@@ -21,6 +21,7 @@ abstract: 'Training support vector machines (SVM) with indefinite kernels has re
   treats both training and test examples consistently. Finally, it achieves the highest
   accuracy among all methods that train SVM with indefinite kernels with a statistically
   significant evidence while also retaining sparsity of the support vector set.'
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: alabdulmohsin14
