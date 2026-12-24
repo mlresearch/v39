@@ -32,6 +32,7 @@ lastpage: 47
 page: 32-47
 order: 32
 cycles: false
+bibtex_author: Alabdulmohsin, Ibrahim and Gao, Xin and Zhang, Xiangliang Zhang
 author:
 - given: Ibrahim
   family: Alabdulmohsin
